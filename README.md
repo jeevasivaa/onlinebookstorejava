@@ -1,4 +1,4 @@
-# Enhanced Online Bookstore (Java AWT GUI
+# Enhanced Online Bookstore (Java AWT GUI)
 
 ## 📚 Description
 This is a Java-based graphical user interface (GUI) application for an online bookstore. Built using Java AWT, it allows users to register, log in, browse available books, add them to a cart, and make payments using various methods.
